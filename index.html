@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MiniStore UI</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Categories</h2>
+    <ul id="categoryList"></ul>
+
+    <h3>Price</h3>
+    <input type="range" id="priceRange" min="0" max="2000" />
+
+    <h3>Rating</h3>
+    <select id="ratingFilter">
+      <option value="0">All</option>
+      <option value="4">4+ Stars</option>
+      <option value="3">3+ Stars</option>
+    </select>
+  </aside>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <input type="text" id="search" placeholder="Search products..." />
+      <button onclick="loadProducts()">Refresh</button>
+    </header>
+
+    <!-- GRID -->
+    <section id="products" class="grid"></section>
+
+  </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeBtn">✖</span>
+    <div id="detail"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
